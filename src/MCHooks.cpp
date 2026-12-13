@@ -131,7 +131,7 @@ DeclareHook(RayTracingResourcesConstructor, void,
            onResolutionChangedCallback, debugModeInfo);
 }
 
-DeclareHook(RayTracingResourcesConstrucstor, void, void *_this) {
+DeclareHook(RayTracingResourcesConstructor, void, void *_this) {
   original(_this);
   if (!gDeferredParams) {
     gDeferredParams =
@@ -207,7 +207,7 @@ void initMCHooks() {
              // 1.21.100
              "48 89 5C 24 ? 48 89 6C 24 ? 56 57 41 56 48 83 EC 50 0F 29 74 24 "
              "? 48 8B 05 ? ? ? ? 48 33 C4 48 89 44 24 ? 4D 8B F1");
-  TrySigHook(RayTracingResourcesConstrucstor,
+  TrySigHook(RayTracingResourcesConstructor,
              // 1.26.20
              // TODO
              // 1.21.100
